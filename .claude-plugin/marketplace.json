@@ -1,0 +1,13 @@
+{
+  "name": "personal-skills",
+  "owner": {
+    "name": "Angelos Patrikis"
+  },
+  "plugins": [
+    {
+      "name": "personal",
+      "source": "./plugins/personal",
+      "description": "My own skills, made for my own use."
+    }
+  ]
+}
